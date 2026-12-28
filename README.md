@@ -1,3 +1,8 @@
+> [!IMPORTANT]
+> **k has moved to Tangled: <https://tangled.org/justingarrison.com/k>**
+>
+> New releases and the latest code are there. `brew install --cask rothgar/tap/k` already uses it. This GitHub copy is archived, and its old releases stay available.
+
 <p align="center">
   <img src="/img/banner.jpg" />
 </p>
